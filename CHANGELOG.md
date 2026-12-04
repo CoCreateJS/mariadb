@@ -1,3 +1,19 @@
+# [3.0.0](https://github.com/CoCreateJS/mariadb/compare/v2.0.2...v3.0.0) (2026-12-04)
+
+
+* feat!: use camelCase identity fields ([b619193](https://github.com/CoCreateJS/mariadb/commit/b619193dc5520ad25292f298e306ba9b7efb0d46))
+
+
+### Bug Fixes
+
+* standardize execute database payloads ([fd3463c](https://github.com/CoCreateJS/mariadb/commit/fd3463c8c8ab63aabcc1e8c0746b5ae2a67421de))
+* update server dependencies and database behavior ([a644e68](https://github.com/CoCreateJS/mariadb/commit/a644e68f2c0729fb4d1458135d806a3b216907e0))
+
+
+### BREAKING CHANGES
+
+* Replace organization_id and user_id contracts with organizationId and userId.
+
 ## [2.0.2](https://github.com/CoCreateJS/mariadb/compare/v2.0.1...v2.0.2) (2026-11-07)
 
 
