@@ -1,3 +1,10 @@
+## [3.0.1](https://github.com/CoCreateJS/mariadb/compare/v3.0.0...v3.0.1) (2026-12-10)
+
+
+### Bug Fixes
+
+* update dependencies and release automation ([772ea1b](https://github.com/CoCreateJS/mariadb/commit/772ea1be00560583b9e8d0aa5846b1a79bd1bf10))
+
 # [3.0.0](https://github.com/CoCreateJS/mariadb/compare/v2.0.2...v3.0.0) (2026-12-04)
 
 
